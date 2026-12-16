@@ -1,4 +1,4 @@
-/**
+ /**
  * @file main.c
  * @brief Main source code for the Reflectance Sensor program.
  *
